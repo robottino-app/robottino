@@ -1,2 +1,85 @@
-# robottino
-Robottino con doppia modalità Cleaner / Sheep
+<p align="center">
+  <img src="immagini/avatar.png" width="160" alt="Robottino">
+</p>
+
+<h1 align="center">Robottino</h1>
+<p align="center"><b>Un piccolo robot aspirapolvere che vive sul desktop di Windows.</b><br>
+Ti tiene compagnia girando per lo schermo (<b>Sheep</b>) oppure mette in ordine i file del desktop (<b>Cleaner</b>).</p>
+
+<p align="center">
+  <a href="../../releases/latest"><b>⬇️ Scarica l'ultima versione</b></a>
+</p>
+
+<p align="center">
+  <img src="immagini/base.png" width="640" alt="La base del Robottino in modalità Sheep e Cleaner">
+</p>
+
+## Cosa fa
+
+### 🐑 Sheep: ti tiene compagnia
+- Gira per il desktop come un vero robot aspirapolvere e torna alla base a ricaricarsi.
+- Tre percorsi: **casuale**, **a S** oppure **a S incrociata**. Nei percorsi a S fa prima il giro dei bordi, poi pulisce zona per zona.
+- Gira attorno alle finestre aperte senza mai entrarci, e si nasconde quando guardi un video a schermo intero.
+- Tipo di pulizia **Aspira** oppure **Lava**, con una scia d'acqua che si asciuga dopo 1, 2 o 4 secondi.
+- Ogni tanto "aspira la polvere" dalle icone, solo per finta.
+
+### 🧹 Cleaner: mette in ordine il desktop
+- **Pulisce i file del desktop:** li sposta in una cartella, divisi per tipo (documenti, immagini, video…), con l'icona che viene risucchiata come un lenzuolo.
+- **Riordina le icone:** le spinge una a una nella griglia di Windows, mantenendo il loro ordine e lasciando libera la zona della base.
+- **Non cancella mai niente:** *"Annulla l'ultima operazione"* rimette i file al loro posto, nello stesso punto del desktop. Ripetendolo, annulla anche le operazioni precedenti.
+- Va più piano quando i file sono pochi e più veloce quando sono tanti.
+
+### 🗓 Pulizia programmata e modalità notte
+- Sceglie da solo quando pulire: ogni giorno, ogni tot ore, una volta a settimana oppure solo in alcuni giorni.
+- Disegna la traccia del percorso, come le app dei robot veri.
+- Dopo il tramonto abbassa le luci del desktop e accende il suo faro.
+
+### 😴 Modalità sonno
+Se non usi il PC per un po', torna alla base e si addormenta: chiude gli occhi e gli escono le "z". Ogni tanto apre un occhio e si guarda intorno. Al primo movimento del mouse si sveglia.
+
+<p align="center">
+  <img src="immagini/sonno.gif" width="330" alt="Il Robottino che dorme">
+</p>
+
+### ⚙️ Impostazioni
+Si aprono dalla rotellina sulla base o col tasto destro sul robottino.
+
+<p align="center">
+  <img src="immagini/pannello.png" width="820" alt="Il pannello delle impostazioni">
+</p>
+
+## Requisiti
+- Windows 10 o Windows 11.
+- Nient'altro: usa PowerShell, che è già incluso in Windows. Non serve installare niente e non servono permessi di amministratore.
+- Niente intelligenza artificiale e niente connessione a Internet.
+
+## Come si avvia
+1. Scarica lo zip dall'[ultima versione](../../releases/latest).
+2. Estrai i due file (`robottino.ps1` e `Avvia Robottino.bat`) in una cartella a tua scelta.
+3. Fai doppio clic su **Avvia Robottino.bat**.
+
+La prima volta Windows potrebbe mostrare un avviso perché il file viene da Internet. In quel caso clicca *Ulteriori informazioni* e poi *Esegui comunque*.
+
+Per farlo partire insieme a Windows, metti un collegamento ad *Avvia Robottino.bat* nella cartella Esecuzione automatica: premi `Win + R`, scrivi `shell:startup` e premi Invio.
+
+## Come si usa
+| Cosa fai | Cosa succede |
+|---|---|
+| Pecora / scopa sulla base | Scegli la modalità Sheep o Cleaner |
+| ▶ sulla base | Parte (Sheep: a spasso; Cleaner: pulisce i file) |
+| ■ sulla base | Si ferma e torna alla base |
+| Rotellina o tasto destro sul robottino | Apre le impostazioni |
+| Doppio clic sul robottino | Pausa / riparti |
+| Trascini una cartella sul robottino | Ti dice cosa c'è dentro |
+| Trascini la base | La sposti dove vuoi |
+
+## Dove salva i dati
+- I file raccolti dal desktop finiscono nella cartella **Base del Robottino** sul desktop (si può cambiare dalle impostazioni).
+- Le impostazioni e la cronologia per annullare stanno in `%LOCALAPPDATA%\Robottino`.
+
+**Per disinstallare** basta cancellare la cartella del programma e `%LOCALAPPDATA%\Robottino`.
+
+## Crediti
+Creato da **Claudio Franca**.
+
+Se ti piace, puoi offrirmi un caffè ☕ su Ko-fi (link in arrivo).
