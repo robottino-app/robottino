@@ -82,4 +82,4 @@ Per farlo partire insieme a Windows, metti un collegamento ad *Avvia Robottino.b
 ## Crediti
 Creato da **Claudio Franca**.
 
-Se ti piace, puoi offrirmi un caffè ☕ su Ko-fi (link in arrivo).
+Se ti piace, puoi offrirmi un caffè ☕ su **[Ko-fi](https://ko-fi.com/claudiofranca68)**.
