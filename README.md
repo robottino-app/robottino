@@ -3,8 +3,10 @@
 </p>
 
 <h1 align="center">Robottino</h1>
-<p align="center"><b>Un piccolo robot aspirapolvere che vive sul desktop di Windows.</b><br>
-Ti tiene compagnia girando per lo schermo (<b>Sheep</b>) oppure mette in ordine i file del desktop (<b>Cleaner</b>).</p>
+<h3 align="center">Ti fa compagnia sempre.<br>Pulisce solo quando vuoi tu.</h3>
+
+<p align="center">Il robot aspirapolvere per il desktop di Windows.<br>
+Gironzola per lo schermo e ti tiene compagnia (<b>Sheep</b>), oppure mette in ordine i file del desktop (<b>Cleaner</b>), solo quando glielo chiedi.</p>
 
 <p align="center">
   <a href="../../releases/latest"><b>⬇️ Scarica l'ultima versione</b></a>
