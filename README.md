@@ -71,6 +71,13 @@ La prima volta Windows potrebbe mostrare un avviso perché il file viene da Inte
 
 Per farlo partire insieme a Windows, metti un collegamento ad *Avvia Robottino.bat* nella cartella Esecuzione automatica: premi `Win + R`, scrivi `shell:startup` e premi Invio.
 
+## Come aggiornare
+1. Spegni il robottino (scheda Crediti → *Spegni il robottino*).
+2. Sostituisci `robottino.ps1` e `Avvia Robottino.bat` con quelli della nuova versione (oppure estrai lo zip in una cartella nuova).
+3. Riavvialo con **Avvia Robottino.bat**.
+
+I file già aspirati restano nella cartella della base e impostazioni e cronologia restano in `%LOCALAPPDATA%\Robottino`: anche dopo l'aggiornamento *"Annulla l'ultima operazione"* rimette i file al loro posto sul desktop.
+
 ## Come si usa
 | Cosa fai | Cosa succede |
 |---|---|
