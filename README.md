@@ -49,6 +49,9 @@ Solo in Sheep: se non usi il PC per un po', torna alla base e si addormenta: chi
   <img src="immagini/sonno.gif" width="330" alt="Il Robottino che dorme">
 </p>
 
+### 🎄 A Natale
+Dall'8 dicembre al 6 gennaio il Robottino si mette il cappello rosso, con la coda che dondola mentre gira. Sulla base la scritta ROBOTTINO si accende di lucine colorate e la pecora ha il suo cappellino. In modalità Sheep lascia dietro di sé una catena di luci che si spengono da sole dopo pochi secondi, e mai sopra le finestre su cui lavori.
+
 ### ⚙️ Impostazioni
 Si aprono dalla rotellina sulla base o col tasto destro sul robottino. In cima a ogni scheda c'è la funzione **Predefinita**, quella che parte col tasto ▶; la scheda **?** spiega in breve le due modalità.
 
